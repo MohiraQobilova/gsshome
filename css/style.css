@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+.nav-bg {
+  background-color: rgb(35, 37, 37) !important;
+  color: white !important;
+}
+
+.carousel-item{
+    height: 70vh;
+    object-fit: contain;
+}
+.carousel-inner, .carousel-item {
+  padding: 0;
+  margin: 0;
+}
+header .container, .hero .container {
+  padding-top: 0;
+  padding-bottom: 0;
+}
+header, .hero {
+  margin: 0;
+  padding: 0;
+}
+
+.scroll{
+  position: sticky !important;
+  top: 0;
+  z-index: 999;
+  background-color: aqua;
+}
+
+/* top-project */
+
+
+.top-project .card .bi-hospital{
+  font-size: 50px;
+  color: yellow;
+
+
+}
+
+.top-project .btn-new{
+  background-color:black;
+  color: yellow;
+}
+
+.top-project .btn-new:hover{
+  background-color:yellow;
+  color: black;
+}
+
+/* tovar */
+
+
+
+.tovar .btn-new{
+  background-color:black;
+  color: yellow;
+}
+.tovar .btn-new:hover{
+  background-color:yellow;
+  color: black;
+}
+.hero {
+  margin-top: 0;
+}
+li{
+  list-style-type: none;
+}
+
+@media(max-width:575.98px){
+  .carousel-item{
+    height: 50vh;
+    object-fit: cover;
+  }
+
+    .carousel-item img{
+      height: 100%;
+      object-fit: cover;
+    }
+
+
+}
